@@ -1,0 +1,6 @@
+#ignore these files
+DBSCAN.ipynb
+hierarchical.ipynb
+Kmeans.ipynb
+KMeansforIris.ipynb
+smartcart_customers.csv
